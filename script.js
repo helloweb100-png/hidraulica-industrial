@@ -481,7 +481,7 @@ const WHATSAPP_NUMERO = "526644090006";
         return;
       }
       nom.removeAttribute('aria-invalid'); err.textContent = '';
-      if (!WHATSAPP_NUMERO) { ok.textContent = 'Por ahora llámanos al 664 409 0006 o escríbenos por correo.'; return; }
+      if (!WHATSAPP_NUMERO) { ok.textContent = 'Por ahora llámanos al 664 409 0006.'; return; }
       const v = (id) => $(id).value.trim();
       const lines = [
         BASE_MSG,
